@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mátrix Radar - Mátrix Randi App Béta</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        body {
+            background-color: #050505;
+            color: #00ff66;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle, #0a1f0a 0%, #000000 80%);
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            max-width: 600px;
+            background: rgba(0, 20, 10, 0.8);
+            border: 1px solid #00ff66;
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.3);
+            border-radius: 12px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 10px #00ff66;
+        }
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #88cc99;
+        }
+        .btn {
+            display: inline-block;
+            background-color: transparent;
+            color: #00ff66;
+            border: 2px solid #00ff66;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 255, 102, 0.2);
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #00ff66;
+            color: #000000;
+            box-shadow: 0 0 25px #00ff66;
+        }
+        .guide {
+            margin-top: 30px;
+            text-align: left;
+            border-top: 1px solid #1f4d2e;
+            padding-top: 20px;
+        }
+        .guide h2 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: #00ff66;
+        }
+        .guide ol {
+            padding-left: 22px;
+            color: #88cc99;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .guide li {
+            margin-bottom: 8px;
+        }
+        .guide b {
+            color: #00ff66;
+        }
+        .guide-note {
+            font-size: 0.85rem;
+            color: #66aa77;
+            margin: 14px 0 0 0;
+            line-height: 1.5;
+        }
+        .qr {
+            margin-top: 25px;
+        }
+        .qr img {
+            background: #ffffff;
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 255, 102, 0.3);
+        }
+        .footer-note {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: #448855;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mátrix Radar</h1>
+        <p><!-- Smith ügynök tévedett, a szerelem mentette meg a valóságot. -->
+		Találj rá a digitális szerelem hullámhosszára! Csatlakozz a béta tesztelők táborához még a januári hivatalos indulás előtt.</p>
+        
+        <!-- Ide jön majd az APK fájl letöltési linkje -->
+        <!-- Netlify-on: <a href="construct-radar.apk" class="btn" download>APK Letöltése (Béta)</a> -->
+        <!-- GitHub-on: az APK a Releases részről jön, mindig a legfrissebb kiadásból. -->
+        <a href="https://github.com/6503-create/construct-radar/releases/latest/download/construct-radar.apk" class="btn">APK Letöltése (Béta)</a>
+
+        <!-- Telepítési útmutató -->
+        <div class="guide">
+            <h2>&gt; Telepítés lépésről lépésre</h2>
+            <ol>
+                <li>Nyisd meg ezt az oldalt <b>Android telefonon</b>, és koppints az <b>APK Letöltése</b> gombra (a fájl kb. 33 MB).</li>
+                <li>Ha a böngésző figyelmeztet, válaszd a <b>Letöltés mindenképp</b> lehetőséget.</li>
+                <li>A letöltés végén koppints a <b>Megnyitás</b> gombra, vagy keresd meg a fájlt a <b>Fájlok → Letöltések</b> mappában.</li>
+                <li>Koppints a <b>Telepítés</b> gombra, majd a megerősítő ablakban újra a <b>Telepítés</b> gombra.</li>
+                <li>A telepítés végén koppints a <b>Megnyitás</b> gombra.</li>
+            </ol>
+            <p class="guide-note">
+                <b>Miért kér engedélyt a telefon?</b> Az app a béta időszakban még nem a Google Play áruházból érkezik,
+                hanem közvetlenül innen. Az Android ilyenkor alapból óvatos, ezért egyszer engedélyezni kell a telepítést.
+                Ha a Play Protect figyelmeztet, válaszd a <b>Telepítés mindenképp</b> lehetőséget.
+                Az app csak Androidon fut, iPhone-ra jelenleg nem telepíthető.
+            </p>
+        </div>
+
+        <!-- QR-kód: számítógépről nézve telefonnal beolvasható -->
+        <div class="qr">
+            <img src="construct-radar-qr.png" alt="QR-kód a letöltőoldalhoz" width="180" height="180">
+            <p class="guide-note">Számítógépről nézed? Olvasd be a QR-kódot a telefonoddal, és ott töltsd le az appot.</p>
+        </div>
+        
+        <div class="footer-note">
+            [ Rendszer státusz: Várólista aktív / Januári élesítés ]
+        </div>
+    </div>
+
+</body>
+</html>
