@@ -10,73 +10,72 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Courier New', Courier, monospace;
+            /* Korábban: 'Courier New' (Mátrix stílus, fekete-zöld). A régi oldal: index-github-matrix.html */
+            font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         }
+        /* Fehér-korall, az app színeiben. */
         body {
-            background-color: #050505;
-            color: #00ff66;
+            background-color: #f3f4f6;
+            color: #2b2b2b;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
             overflow-x: hidden;
-            background-image: radial-gradient(circle, #0a1f0a 0%, #000000 80%);
+            padding: 16px;
         }
         .container {
             text-align: center;
-            padding: 40px;
+            padding: 40px 32px;
             max-width: 600px;
-            background: rgba(0, 20, 10, 0.8);
-            border: 1px solid #00ff66;
-            box-shadow: 0 0 20px rgba(0, 255, 102, 0.3);
-            border-radius: 12px;
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+            border-radius: 18px;
         }
         h1 {
-            font-size: 2.5rem;
+            font-size: 2.3rem;
             margin-bottom: 10px;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            text-shadow: 0 0 10px #00ff66;
+            letter-spacing: 1px;
+            color: #f0625d;
         }
         p {
             font-size: 1.1rem;
             margin-bottom: 30px;
-            color: #88cc99;
+            color: #6b6b6b;
+            line-height: 1.5;
         }
         .btn {
             display: inline-block;
-            background-color: transparent;
-            color: #00ff66;
-            border: 2px solid #00ff66;
-            padding: 15px 30px;
-            font-size: 1.2rem;
+            background-color: #f0625d;
+            color: #ffffff;
+            padding: 15px 34px;
+            font-size: 1.15rem;
             font-weight: bold;
             text-decoration: none;
-            text-transform: uppercase;
-            border-radius: 6px;
-            transition: all 0.3s ease;
-            box-shadow: 0 0 10px rgba(0, 255, 102, 0.2);
+            border-radius: 28px;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 14px rgba(240, 98, 93, 0.35);
             cursor: pointer;
         }
         .btn:hover {
-            background-color: #00ff66;
-            color: #000000;
-            box-shadow: 0 0 25px #00ff66;
+            background-color: #e2504b;
+            box-shadow: 0 6px 18px rgba(240, 98, 93, 0.45);
         }
         .guide {
             margin-top: 30px;
             text-align: left;
-            border-top: 1px solid #1f4d2e;
+            border-top: 1px solid #e6e7ea;
             padding-top: 20px;
         }
         .guide h2 {
             font-size: 1.1rem;
             margin-bottom: 12px;
-            color: #00ff66;
+            color: #2b2b2b;
         }
         .guide ol {
             padding-left: 22px;
-            color: #88cc99;
+            color: #6b6b6b;
             font-size: 0.95rem;
             line-height: 1.5;
         }
@@ -84,11 +83,11 @@
             margin-bottom: 8px;
         }
         .guide b {
-            color: #00ff66;
+            color: #f0625d;
         }
         .guide-note {
             font-size: 0.85rem;
-            color: #66aa77;
+            color: #9a9a9a;
             margin: 14px 0 0 0;
             line-height: 1.5;
         }
@@ -98,13 +97,14 @@
         .qr img {
             background: #ffffff;
             padding: 8px;
-            border-radius: 8px;
-            box-shadow: 0 0 15px rgba(0, 255, 102, 0.3);
+            border-radius: 12px;
+            border: 1px solid #e6e7ea;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
         }
         .footer-note {
             margin-top: 25px;
             font-size: 0.85rem;
-            color: #448855;
+            color: #9a9a9a;
         }
     </style>
 </head>
